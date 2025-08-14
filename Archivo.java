@@ -16,7 +16,9 @@ public class Archivo {
 
         int suma = numero1 + numero2;
 
-        System.out.print("\nLa suma es: " + suma);
+        System.out.println("\nLa suma es: " + suma);
+
+        System.out.println("\nGracias por utilizar este programa");
 
         scanner.close();    
     }
