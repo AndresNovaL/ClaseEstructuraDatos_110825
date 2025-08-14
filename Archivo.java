@@ -5,6 +5,9 @@ public class Archivo {
         
         Scanner scanner = new Scanner(System.in);
 
+        System.out.println("*** Bienvenido al programa que suma dos números ***");
+        System.out.println("\nA continuación, se te pedirán dos números: ");
+
         System.out.print("\nIngresa el primer número: ");
         int numero1 = scanner.nextInt();
 
